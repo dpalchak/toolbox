@@ -34,6 +34,8 @@ setopt appendhistory autocd extendedglob no_share_history
 unsetopt share_history correct path_dirs
 
 prompt sorin
+# Adjust sorin prompt to always show hostname, but only show username if connected via SSH.
+PROMPT='${SSH_TTY:+"%F{9}%n%f%F{7}@%f"}%F{3}%m%f %F{4}${_prompt_sorin_pwd}%(!. %B%F{1}#%f%b.)${editor_info[keymap]} '
 
 # This way the completion script does not have to parse Bazel's options
 # repeatedly.  The directory in cache-path must be created manually.
@@ -136,12 +138,20 @@ alias ..="cd .."
 alias ...="cd ../.."
 alias ....="cd ../../.."
 alias cdlatest='cd *(/[-1])'
+cdm() {
+  mkdir -p "$1" && cd "$1"
+}
 
 
 alias garden="cd ~/projects/teagarden"
 alias waymod="cd ~/projects/waymo"
 alias skip="cd ~/projects/skip"
+alias skipc="devcontainer exec --config ~/projects/devcontainers/skip.github.com/skip-innovations/skip/.devcontainer/devcontainer.json --workspace-folder ~/projects/skip zsh"
 alias njp="nrfjprog"
+
+function dockrun() {
+  docker run --rm -it --user "$(id -u):$(id -g)" -v /home/dpalchak:/home/dpalchak -w /home/dpalchak $1 bash
+}
 
 # Change to the root directory of the current git repo
 alias gittop='git rev-parse --show-toplevel'
@@ -368,6 +378,7 @@ alias gpat='git push --all && git push --tags'
 alias gpt='git push --tags'
 alias gpuc='git push --set-upstream origin "$(git-branch-current 2> /dev/null)"'
 alias gpm='git push . origin/main:main'
+alias gpudavid='git push origin HEAD:david/$(git branch --show-current)'
 
 # Pull (pl)
 alias gpl='git pull'
