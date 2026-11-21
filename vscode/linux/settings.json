@@ -251,5 +251,26 @@
     "remote.autoForwardPortsSource": "hybrid",
     "clangd.arguments": [
         "--clang-tidy=false"
-    ]
+    ],
+    "dev.containers.repositoryConfigurationPaths": [
+    "/home/dpalchak/projects/devcontainers",
+  ],
+  "claudeCode.preferredLocation": "panel",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "prettier.proseWrap": "always",
+  "prettier.printWidth": 100,
+  "atlascode.jira.enabled": true,
+  "atlascode.bitbucket.enabled": false,
+  "atlascode.rovodev.enabled": false,
+  "atlascode.bitbucket.contextMenus.enabled": false,
+
+  "[markdown]": {
+    "files.trimTrailingWhitespace": false
+  },
+  "atlascode.jira.lastCreatePreSelectedValues": {
+    "siteId": "0a1ecd41-ced4-4006-94b6-c22630cacd06",
+    "projectKey": "MOGO2",
+    "issueTypeId": "10024"
+  },
+  "githubPullRequests.openPullLinks": false
 }

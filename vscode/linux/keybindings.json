@@ -366,4 +366,13 @@
     "command": "-clipboard-manager.editor.copyToHistory",
     "when": "textInputFocus && !editorReadonly"
   },
+  {
+    "key": "ctrl+alt+t",
+    "command": "googleTasks.focus"
+  },
+  {
+    "key": "ctrl+space",
+    "command": "googleTasks.completeTask",
+    "when": "googleTasks.visible && googleTasks.active"
+  }
 ]
