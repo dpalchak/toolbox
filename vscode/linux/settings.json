@@ -1,260 +1,244 @@
 {
-    "[cpp]": {
-        "editor.defaultFormatter": "cider-team.vscode-ciderlsp"
-    },
-    "auto-comment-blocks.singleLineBlockOnEnter": true,
-    "C_Cpp.clang_format_fallbackStyle": "{ BasedOnStyle: Google, IndentWidth: 4, TabWidth: 4, ColumnLimit: 100, AllowShortBlocksOnASingleLine: \"Empty\", AllowShortFunctionsOnASingleLine: \"Empty\", AllowShortEnumsOnASingleLine: false, AllowShortIfStatementsOnASingleLine: \"Never\", AllowShortLoopsOnASingleLine: false, AccessModifierOffset: -4}",
-    "C_Cpp.clang_format_path": "/usr/bin/clang-format",
-    "C_Cpp.clang_format_style": "{ BasedOnStyle: Google, IndentWidth: 4, TabWidth: 4, ColumnLimit: 300, AllowShortBlocksOnASingleLine: \"Empty\", AllowShortFunctionsOnASingleLine: \"Empty\", AllowShortEnumsOnASingleLine: false, AllowShortIfStatementsOnASingleLine: \"Never\", AllowShortLoopsOnASingleLine: false, AccessModifierOffset: -4}",
-    "C_Cpp.default.cppStandard": "c++17",
-    "C_Cpp.default.cStandard": "c11",
-    "C_Cpp.default.intelliSenseMode": "gcc-arm",
-    "C_Cpp.dimInactiveRegions": false,
-    "C_Cpp.errorSquiggles": "Enabled",
-    "C_Cpp.inactiveRegionOpacity": 0.75,
-    "C_Cpp.inlayHints.referenceOperator.enabled": true,
-    "C_Cpp.intelliSenseCacheSize": 20000,
-    "C_Cpp.intelliSenseEngine": "disabled",
-    "C_Cpp.intelliSenseEngineFallback": "Enabled",
-    "C_Cpp.intelliSenseMemoryLimit": 8192,
-    "C_Cpp.intelliSenseUpdateDelay": 1500,
-    "C_Cpp.loggingLevel": "Debug",
-    "chat.titleBar.signIn.enabled": false,
-    "ciderlsp.diagnostics.removeMessageRegex": "whitespace/end_of_line",
-    "clangd.path": "/usr/bin/clangd",
-    "clipboard-manager.maxClips": 25,
-    "clipboard-manager.moveToTop": false,
-    "cmake.configureOnOpen": false,
-    "cmake.showOptionsMovedNotification": false,
-    "commit-message-editor.view.rulers": [
-        50,
-        72
+  "[cpp]": {
+    "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
+    "editor.links": false
+  },
+  "[c]": {
+    "editor.links": false
+  },
+  "auto-comment-blocks.singleLineBlockOnEnter": true,
+  "C_Cpp.clang_format_fallbackStyle": "{ BasedOnStyle: Google, IndentWidth: 4, TabWidth: 4, ColumnLimit: 100, AllowShortBlocksOnASingleLine: \"Empty\", AllowShortFunctionsOnASingleLine: \"Empty\", AllowShortEnumsOnASingleLine: false, AllowShortIfStatementsOnASingleLine: \"Never\", AllowShortLoopsOnASingleLine: false, AccessModifierOffset: -4}",
+  "C_Cpp.clang_format_path": "/usr/bin/clang-format",
+  "C_Cpp.default.cppStandard": "c++17",
+  "C_Cpp.default.cStandard": "c11",
+  "C_Cpp.default.intelliSenseMode": "gcc-arm",
+  "C_Cpp.dimInactiveRegions": false,
+  "C_Cpp.errorSquiggles": "Enabled",
+  "C_Cpp.inactiveRegionOpacity": 0.75,
+  "C_Cpp.inlayHints.referenceOperator.enabled": true,
+  "C_Cpp.intelliSenseCacheSize": 20000,
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "C_Cpp.intelliSenseEngineFallback": "Enabled",
+  "C_Cpp.intelliSenseMemoryLimit": 8192,
+  "C_Cpp.intelliSenseUpdateDelay": 1500,
+  "C_Cpp.loggingLevel": "Debug",
+  "chat.titleBar.signIn.enabled": false,
+  "ciderlsp.diagnostics.removeMessageRegex": "whitespace/end_of_line",
+  "clangd.path": "/usr/bin/clangd",
+  "clipboard-manager.maxClips": 25,
+  "clipboard-manager.moveToTop": false,
+  "cmake.configureOnOpen": false,
+  "cmake.showOptionsMovedNotification": false,
+  "commit-message-editor.view.rulers": [50, 72],
+  "commit-message-editor.view.useMonospaceEditor": true,
+  "cortex-debug.enableTelemetry": false,
+  "cSpell.allowCompoundWords": true,
+  "cSpell.diagnosticLevel": "Hint",
+  "cSpell.enabled": false,
+  "debug.focusWindowOnBreak": false,
+  "debug.toolBarLocation": "docked",
+  "devicetree.defaultBoard": "matcha_ns",
+  "devicetree.zephyr": "/home/palchak/projects/pointy/boosty/third_party/nordic/connect_sdk/zephyr",
+  "diffEditor.ignoreTrimWhitespace": false,
+  "diffEditor.useInlineViewWhenSpaceIsLimited": false,
+  "editor.acceptSuggestionOnEnter": "on",
+  "editor.fontSize": 12,
+  "editor.guides.highlightActiveIndentation": false,
+  "editor.guides.indentation": false,
+  "editor.hover.delay": 500,
+  "editor.inlayHints.enabled": "off",
+  "editor.inlineSuggest.mode": "prefix",
+  "editor.minimap.enabled": false,
+  "editor.multiCursorModifier": "alt",
+  "editor.occurrencesHighlight": "off",
+  "editor.quickSuggestions": {
+    "other": "off",
+  },
+  "editor.quickSuggestionsDelay": 2000,
+  "editor.renderWhitespace": "trailing",
+  "editor.rulers": [100],
+  "editor.showFoldingControls": "always",
+  "editor.suggest.showColors": false,
+  "editor.suggest.showConstants": false,
+  "editor.suggest.showCustomcolors": false,
+  "editor.suggest.showDeprecated": false,
+  "editor.suggest.showEvents": false,
+  "editor.suggest.showIssues": false,
+  "editor.suggest.showUsers": false,
+  "editor.suggest.showWords": false,
+  "editor.suggest.snippetsPreventQuickSuggestions": false,
+  "editor.suggestSelection": "recentlyUsedByPrefix",
+  "editor.tabSize": 4,
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": ["asn1.keywords"],
+        "settings": {
+          "foreground": "#C586C0",
+        },
+      },
+      {
+        "scope": ["asn1.moduleName"],
+        "settings": {
+          "foreground": "#A8962A",
+        },
+      },
+      {
+        "scope": ["asn1.typeName"],
+        "settings": {
+          "foreground": "#d7ba7d",
+        },
+      },
+      {
+        "scope": ["asn1.identifier"],
+        "settings": {
+          "foreground": "#4CC1BB",
+        },
+      },
+      {
+        "scope": ["asn1.openTypeIdentifier"],
+        "settings": {
+          "foreground": "#696969",
+        },
+      },
     ],
-    "commit-message-editor.view.useMonospaceEditor": true,
-    "cortex-debug.enableTelemetry": false,
-    "cSpell.allowCompoundWords": true,
-    "cSpell.diagnosticLevel": "Hint",
-    "cSpell.enabled": false,
-    "debug.focusWindowOnBreak": false,
-    "debug.toolBarLocation": "docked",
-    "devicetree.defaultBoard": "matcha_ns",
-    "devicetree.zephyr": "/home/palchak/projects/pointy/boosty/third_party/nordic/connect_sdk/zephyr",
-    "diffEditor.ignoreTrimWhitespace": false,
-    "diffEditor.useInlineViewWhenSpaceIsLimited": false,
-    "editor.acceptSuggestionOnEnter": "on",
-    "editor.fontSize": 12,
-    "editor.guides.highlightActiveIndentation": false,
-    "editor.guides.indentation": false,
-    "editor.hover.delay": 500,
-    "editor.inlayHints.enabled": "off",
-    "editor.inlineSuggest.mode": "prefix",
-    "editor.minimap.enabled": false,
-    "editor.multiCursorModifier": "alt",
-    "editor.occurrencesHighlight": "off",
-    "editor.quickSuggestions": {
-        "other": "off"
+  },
+  "editor.wrappingIndent": "indent",
+  "explorer.autoReveal": false,
+  "explorer.compactFolders": false,
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "files.associations": {
+    "*.cfg": "plaintext",
+    "*.cmake": "cmake",
+    "*.overlay": "dts",
+    "*.py": "python",
+    "Kconfig": "kconfig",
+    "Kconfig.*": "kconfig",
+  },
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 300000,
+  "files.exclude": {
+    "**/.history": true,
+  },
+  "files.trimTrailingWhitespace": true,
+  "geminicodeassist.displayInlineContextHint": false,
+  "geminicodeassist.enableTelemetry": false,
+  "geminicodeassist.inlineSuggestions.enableAuto": false,
+  "geminicodeassist.inlineSuggestions.nextEditPredictions": true,
+  "geminicodeassist.project": "aipp-internal-testing",
+  "geminicodeassist.updateChannel": "Insiders",
+  "git.countBadge": "off",
+  "git.openRepositoryInParentFolders": "never",
+  "git.suggestSmartCommit": false,
+  "gnuGlobal.gtagsForceCpp": "Enabled",
+  "google-plugins.codelensPlugins": [],
+  "http.systemCertificatesNode": true,
+  "jira-plugin.baseUrl": "https://skipwithjoy.atlassian.net",
+  "jira-plugin.username": "david@skipwithjoy.com",
+  "jira-plugin.workingProject": "MOGO2",
+  "kconfig.zephyr.base": "/usr/local/google/home/palchak/projects/pointy/boosty/third_party/nordic/ncs_v1.5.1/zephyr",
+  "local-history.saveDelay": 300,
+  "merge-conflict.decorators.enabled": false,
+  "problems.decorations.enabled": false,
+  "python.languageServer": "Default",
+  "python.venvPath": "${workspaceFolder}/factory/",
+  "remote.SSH.connectTimeout": 60,
+  "scm.defaultViewMode": "tree",
+  "scm.diffDecorations": "gutter",
+  "scm.diffDecorationsGutterVisibility": "hover",
+  "scm.diffDecorationsGutterWidth": 2,
+  "scm.repositories.selectionMode": "single",
+  "scm.showIncomingChanges": "never",
+  "scm.showOutgoingChanges": "never",
+  "search.exclude": {
+    "**/__bvbe": true,
+    "**/.history": true,
+    "**/.venv": true,
+    "**/*.code-search": true,
+    "**/*.orig": true,
+    "**/*.rst": true,
+    "**/bower_components": true,
+    "**/BUILD*": true,
+    "**/estoppel": true,
+    "**/node_modules": true,
+    "**/prebuilt": true,
+  },
+  "search.useIgnoreFiles": false,
+  "security.workspace.trust.enabled": false,
+  "security.workspace.trust.untrustedFiles": "open",
+  "tabnine.experimentalAutoImports": false,
+  "telemetry.telemetryLevel": "off",
+  "terminal.integrated.fontFamily": "Courier New",
+  "testing.gutterEnabled": false,
+  "testMate.cpp.log.logSentry": "disable_3",
+  "testMate.cpp.log.userId": "d68eacf3c2366160bd4e10867160e205a8582935",
+  "testMate.cpp.test.advancedExecutables": [
+    {
+      "catch2": {
+        "ignoreTestEnumerationStdErr": true,
+      },
+      "pattern": "${workspaceFolder}/firmware/app/libboosty_tests/BUILD.linux/boosty.elf",
     },
-    "editor.quickSuggestionsDelay": 2000,
-    "editor.renderWhitespace": "trailing",
-    "editor.rulers": [
-        100
-    ],
-    "editor.showFoldingControls": "always",
-    "editor.suggest.showColors": false,
-    "editor.suggest.showConstants": false,
-    "editor.suggest.showCustomcolors": false,
-    "editor.suggest.showDeprecated": false,
-    "editor.suggest.showEvents": false,
-    "editor.suggest.showIssues": false,
-    "editor.suggest.showUsers": false,
-    "editor.suggest.showWords": false,
-    "editor.suggest.snippetsPreventQuickSuggestions": false,
-    "editor.suggestSelection": "recentlyUsedByPrefix",
-    "editor.tabSize": 4,
-    "editor.tokenColorCustomizations": {
-        "textMateRules": [
-            {
-                "scope": [
-                    "asn1.keywords"
-                ],
-                "settings": {
-                    "foreground": "#C586C0"
-                }
-            },
-            {
-                "scope": [
-                    "asn1.moduleName"
-                ],
-                "settings": {
-                    "foreground": "#A8962A"
-                }
-            },
-            {
-                "scope": [
-                    "asn1.typeName"
-                ],
-                "settings": {
-                    "foreground": "#d7ba7d"
-                }
-            },
-            {
-                "scope": [
-                    "asn1.identifier"
-                ],
-                "settings": {
-                    "foreground": "#4CC1BB"
-                }
-            },
-            {
-                "scope": [
-                    "asn1.openTypeIdentifier"
-                ],
-                "settings": {
-                    "foreground": "#696969"
-                }
-            }
-        ]
-    },
-    "editor.wrappingIndent": "indent",
-    "explorer.autoReveal": false,
-    "explorer.compactFolders": false,
-    "explorer.confirmDelete": false,
-    "explorer.confirmDragAndDrop": false,
-    "files.associations": {
-        "*.cfg": "plaintext",
-        "*.cmake": "cmake",
-        "*.overlay": "dts",
-        "*.py": "python",
-        "Kconfig": "kconfig",
-        "Kconfig.*": "kconfig"
-    },
-    "files.autoSave": "afterDelay",
-    "files.autoSaveDelay": 300000,
-    "files.exclude": {
-        "**/.history": true
-    },
-    "files.trimTrailingWhitespace": true,
-    "geminicodeassist.displayInlineContextHint": false,
-    "geminicodeassist.enableTelemetry": false,
-    "geminicodeassist.inlineSuggestions.enableAuto": false,
-    "geminicodeassist.inlineSuggestions.nextEditPredictions": true,
-    "geminicodeassist.project": "aipp-internal-testing",
-    "geminicodeassist.updateChannel": "Insiders",
-    "git.countBadge": "off",
-    "git.openRepositoryInParentFolders": "never",
-    "git.suggestSmartCommit": false,
-    "gnuGlobal.gtagsForceCpp": "Enabled",
-    "google-plugins.codelensPlugins": [],
-    "http.systemCertificatesNode": true,
-    "jira-plugin.baseUrl": "https://skipwithjoy.atlassian.net",
-    "jira-plugin.username": "david@skipwithjoy.com",
-    "jira-plugin.workingProject": "MOGO2",
-    "kconfig.zephyr.base": "/usr/local/google/home/palchak/projects/pointy/boosty/third_party/nordic/ncs_v1.5.1/zephyr",
-    "local-history.saveDelay": 300,
-    "merge-conflict.decorators.enabled": false,
-    "problems.decorations.enabled": false,
-    "python.languageServer": "Default",
-    "python.venvPath": "${workspaceFolder}/factory/",
-    "remote.SSH.connectTimeout": 60,
-    "scm.defaultViewMode": "tree",
-    "scm.diffDecorations": "gutter",
-    "scm.diffDecorationsGutterVisibility": "hover",
-    "scm.diffDecorationsGutterWidth": 2,
-    "scm.repositories.selectionMode": "single",
-    "scm.showIncomingChanges": "never",
-    "scm.showOutgoingChanges": "never",
-    "search.exclude": {
-        "**/__bvbe": true,
-        "**/.history": true,
-        "**/.venv": true,
-        "**/*.code-search": true,
-        "**/*.orig": true,
-        "**/*.rst": true,
-        "**/bower_components": true,
-        "**/BUILD*": true,
-        "**/estoppel": true,
-        "**/node_modules": true,
-        "**/prebuilt": true
-    },
-    "search.useIgnoreFiles": false,
-    "security.workspace.trust.enabled": false,
-    "security.workspace.trust.untrustedFiles": "open",
-    "tabnine.experimentalAutoImports": false,
-    "telemetry.telemetryLevel": "off",
-    "terminal.integrated.fontFamily": "Courier New",
-    "testing.gutterEnabled": false,
-    "testMate.cpp.log.logSentry": "disable_3",
-    "testMate.cpp.log.userId": "d68eacf3c2366160bd4e10867160e205a8582935",
-    "testMate.cpp.test.advancedExecutables": [
-        {
-            "catch2": {
-                "ignoreTestEnumerationStdErr": true
-            },
-            "pattern": "${workspaceFolder}/firmware/app/libboosty_tests/BUILD.linux/boosty.elf"
-        }
-    ],
-    "update.mode": "manual",
-    "update.showReleaseNotes": false,
-    "window.confirmSaveUntitledWorkspace": false,
-    "window.restoreWindows": "none",
-    "window.title": "${dirty}${activeEditorMedium}",
-    "window.zoomLevel": 1,
-    "workbench.colorCustomizations": {
-        // "editor.findMatchBackground": "#288f8fa2", //Current SEARCH MATCH
-        // "editor.findMatchHighlightBackground": "#0c88088c", //Other SEARCH MATCHES
-        // "editor.selectionBackground": "#1273c2a1", //Currently SELECTED text
-        // "editor.selectionHighlightBackground": "#01832256", //Same content as selection
-        "editor.lineHighlightBackground": "#303040",
-        "editor.selectionHighlightBorder": "#FFF6",
-        "editorGutter.background": "#040404",
-        "gitDecoration.ignoredResourceForeground": "#a4a4a4",
-        "numberedBookmarks.lineBackground": "#007700"
-    },
-    "workbench.editor.closeEmptyGroups": false,
-    "workbench.editor.empty.hint": "hidden",
-    "workbench.editor.enablePreview": false,
-    "workbench.editor.enablePreviewFromQuickOpen": false,
-    "workbench.editor.focusRecentEditorAfterClose": false,
-    "workbench.editor.untitled.hint": "hidden",
-    "workbench.editorAssociations": {
-        "*.ipynb": "jupyter-notebook"
-    },
-    "workbench.externalBrowser": "brave-browser",
-    "workbench.secondarySideBar.defaultVisibility": "hidden",
-    "workbench.startupEditor": "none",
-    "workbench.tree.indent": 16,
-    "workbench.tree.renderIndentGuides": "always",
-    "workbench.browser.searchEngine": "google",
-    "claudeCodeChat.thinking.intensity": "ultrathink",
-    "githubPullRequests.experimental.chat": false,
-    "githubPullRequests.codingAgent.uiIntegration": false,
-    "githubPullRequests.codingAgent.promptForConfirmation": false,
-    "githubPullRequests.codingAgent.enabled": false,
-    "githubPullRequests.codingAgent.autoCommitAndPush": false,
-    "githubPullRequests.useReviewMode": "auto",
-    "containers.containerClient": "com.microsoft.visualstudio.containers.docker",
-    "containers.orchestratorClient": "com.microsoft.visualstudio.orchestrators.podmancompose",
-    "protobuf.protoc.path": "protoc",
-    "protobuf.buf.path": "/home/dpalchak/.config/Code/User/globalStorage/drblury.protobuf-vsc/bin/buf",
-    "jira-plugin.defaultJqlSearch": "project = 'WORKING_PROJECT' AND statusCategory != Done AND status != ASPIRATIONAL ORDER BY status ASC, updated DESC, created DESC",
-    "jira-plugin.groupTaskAndSubtasks": true,
-    "jira-plugin.numberOfIssuesInList": 300,
-    "github.copilot.chat.claudeSonnet5Prompt.enabled": true,
-    "github.copilot.chat.claudeOpus5Prompt.enabled": true,
-    "workbench.colorTheme": "Solarized Dark",
-    "githubPullRequests.ignoreSubmodules": true,
-    "chat.titleBar.openInAgentsWindow.enabled": false,
-    "git.detectSubmodulesLimit": 20,
-    "workbench.tree.enableStickyScroll": false,
-    "terminal.integrated.initialHint": false,
-    "dev.containers.gitCredentialHelperConfigLocation": "system",
-    "remote.autoForwardPortsSource": "hybrid",
-    "clangd.arguments": [
-        "--clang-tidy=false"
-    ],
-    "dev.containers.repositoryConfigurationPaths": [
-    "/home/dpalchak/projects/devcontainers",
   ],
+  "update.mode": "manual",
+  "update.showReleaseNotes": false,
+  "window.confirmSaveUntitledWorkspace": false,
+  "window.restoreWindows": "none",
+  "window.title": "${dirty}${activeEditorMedium}",
+  "window.zoomLevel": 1,
+  "workbench.colorCustomizations": {
+    // "editor.findMatchBackground": "#288f8fa2", //Current SEARCH MATCH
+    // "editor.findMatchHighlightBackground": "#0c88088c", //Other SEARCH MATCHES
+    // "editor.selectionBackground": "#1273c2a1", //Currently SELECTED text
+    // "editor.selectionHighlightBackground": "#01832256", //Same content as selection
+    "editor.lineHighlightBackground": "#303040",
+    "editor.selectionHighlightBorder": "#FFF6",
+    "editorGutter.background": "#040404",
+    "gitDecoration.ignoredResourceForeground": "#a4a4a4",
+    "numberedBookmarks.lineBackground": "#007700",
+  },
+  "workbench.editor.closeEmptyGroups": false,
+  "workbench.editor.empty.hint": "hidden",
+  "workbench.editor.enablePreview": false,
+  "workbench.editor.enablePreviewFromQuickOpen": false,
+  "workbench.editor.focusRecentEditorAfterClose": false,
+  "workbench.editor.untitled.hint": "hidden",
+  "workbench.editorAssociations": {
+    "*.ipynb": "jupyter-notebook",
+  },
+  "workbench.externalBrowser": "brave-browser",
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "workbench.startupEditor": "none",
+  "workbench.tree.indent": 16,
+  "workbench.tree.renderIndentGuides": "always",
+  "workbench.browser.searchEngine": "google",
+  "claudeCodeChat.thinking.intensity": "ultrathink",
+  "githubPullRequests.experimental.chat": false,
+  "githubPullRequests.codingAgent.uiIntegration": false,
+  "githubPullRequests.codingAgent.promptForConfirmation": false,
+  "githubPullRequests.codingAgent.enabled": false,
+  "githubPullRequests.codingAgent.autoCommitAndPush": false,
+  "githubPullRequests.useReviewMode": "auto",
+  "containers.containerClient": "com.microsoft.visualstudio.containers.docker",
+  "containers.orchestratorClient": "com.microsoft.visualstudio.orchestrators.podmancompose",
+  "protobuf.protoc.path": "protoc",
+  "protobuf.buf.path": "/home/dpalchak/.config/Code/User/globalStorage/drblury.protobuf-vsc/bin/buf",
+  "jira-plugin.defaultJqlSearch": "project = 'WORKING_PROJECT' AND statusCategory != Done AND status != ASPIRATIONAL ORDER BY status ASC, updated DESC, created DESC",
+  "jira-plugin.groupTaskAndSubtasks": true,
+  "jira-plugin.numberOfIssuesInList": 300,
+  "github.copilot.chat.claudeSonnet5Prompt.enabled": true,
+  "github.copilot.chat.claudeOpus5Prompt.enabled": true,
+  "workbench.colorTheme": "palchak-dark",
+  "githubPullRequests.ignoreSubmodules": true,
+  "chat.titleBar.openInAgentsWindow.enabled": false,
+  "git.detectSubmodulesLimit": 20,
+  "workbench.tree.enableStickyScroll": false,
+  "terminal.integrated.initialHint": false,
+  "dev.containers.gitCredentialHelperConfigLocation": "system",
+  "remote.autoForwardPortsSource": "hybrid",
+  "clangd.arguments": ["--clang-tidy=false"],
+  "dev.containers.repositoryConfigurationPaths": ["/home/dpalchak/projects/devcontainers"],
   "claudeCode.preferredLocation": "panel",
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "prettier.proseWrap": "always",
@@ -265,12 +249,16 @@
   "atlascode.bitbucket.contextMenus.enabled": false,
 
   "[markdown]": {
-    "files.trimTrailingWhitespace": false
+    "files.trimTrailingWhitespace": false,
   },
   "atlascode.jira.lastCreatePreSelectedValues": {
     "siteId": "0a1ecd41-ced4-4006-94b6-c22630cacd06",
     "projectKey": "MOGO2",
-    "issueTypeId": "10024"
+    "issueTypeId": "10024",
   },
-  "githubPullRequests.openPullLinks": false
+  "githubPullRequests.openPullLinks": false,
+  "C_Cpp.formatting": "clangFormat",
+  "C_Cpp.default.compileCommands": [
+    ""
+  ],
 }

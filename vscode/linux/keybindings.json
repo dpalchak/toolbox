@@ -374,5 +374,10 @@
     "key": "ctrl+space",
     "command": "googleTasks.completeTask",
     "when": "googleTasks.visible && googleTasks.active"
+  },
+  {
+    "key": "ctrl+b",
+    "command": "workbench.action.toggleSidebarVisibility",
+    "when": "atlascode:isEditorFocused"
   }
 ]
