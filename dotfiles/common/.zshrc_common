@@ -147,6 +147,7 @@ alias garden="cd ~/projects/teagarden"
 alias waymod="cd ~/projects/waymo"
 alias skip="cd ~/projects/skip"
 alias skipc="devcontainer exec --config ~/projects/devcontainers/skip.github.com/skip-innovations/skip/.devcontainer/devcontainer.json --workspace-folder ~/projects/skip zsh"
+alias activate_idf='. "/home/dpalchak/.espressif/tools/activate_idf_v5.5.1.sh"'
 alias njp="nrfjprog"
 
 function dockrun() {
