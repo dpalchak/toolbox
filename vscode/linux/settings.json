@@ -261,4 +261,11 @@
   "C_Cpp.default.compileCommands": [
     ""
   ],
+  "idf.currentSetup": "/home/dpalchak/.espressif/v5.5.1/esp-idf",
+  "idf.monitorBaudRate": "115200",
+  "idf.useSerialPortVendorProductFilter": true,
+  "idf.launchMonitorOnDebugSession": true,
+  "idf.monitorNoReset": true,
+  "idf.telemetry": false,
+  "idf.hasWalkthroughBeenShown": true,
 }
